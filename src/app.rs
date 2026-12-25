@@ -36,6 +36,8 @@ pub fn configure() -> ApplicationBuilder {
                 "ai.asepharyana.my.id",
                 "omniroute.imrnes.team",
                 "127.0.0.1",
+                "13.62.102.99",
+                "1.dluto.dpdns.org",
                 "localhost",
             ]);
             middleware.web(|web| {
